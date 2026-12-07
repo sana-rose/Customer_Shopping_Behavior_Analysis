@@ -71,7 +71,7 @@ Summarized findings and recommendations in a written report and a presentation.
 
 ## Dashboard
 
-![Customer Behavior Dashboard](images/dashboard.png)
+![Customer Behavior Dashboard](dashboard.png)
 
 - **KPI cards:** 3.9K customers, $59.76 average purchase, 3.75 average review rating
 - **Charts:** subscription split, revenue and sales by category, revenue and sales by age group
@@ -116,9 +116,3 @@ Summarized findings and recommendations in a written report and a presentation.
     └── dashboard.png
 ```
 
----
-
-## Author
-
-**Amlan Mohanty**
-[GitHub](https://github.com/amlanmohanty1)
